@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "memledger"
+version = "0.1.0"
+description = "SQL-native, explainable memory ledger for AI agents."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [
+  { name = "Codex" },
+]
+dependencies = [
+  "alembic>=1.16.0",
+  "mcp>=1.10.0",
+  "psycopg[binary]>=3.2.0",
+  "pydantic>=2.11.0",
+  "sqlalchemy>=2.0.41",
+  "typer>=0.16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3.0",
+]
+
+[project.scripts]
+memledger = "memledger.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/memledger"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

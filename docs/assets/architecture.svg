@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="560" viewBox="0 0 980 560">
+  <rect width="980" height="560" fill="#f6f4ee"/>
+  <rect x="40" y="60" width="220" height="110" rx="18" fill="#1f3b4d"/>
+  <text x="150" y="104" text-anchor="middle" font-family="Courier New" font-size="28" fill="#ffffff">CLI</text>
+  <text x="150" y="136" text-anchor="middle" font-family="Courier New" font-size="18" fill="#d5e7ef">init · ingest · recall · explain</text>
+
+  <rect x="40" y="220" width="220" height="110" rx="18" fill="#6a3f2c"/>
+  <text x="150" y="264" text-anchor="middle" font-family="Courier New" font-size="28" fill="#ffffff">MCP</text>
+  <text x="150" y="296" text-anchor="middle" font-family="Courier New" font-size="18" fill="#f6ddd0">memory_ingest · memory_recall</text>
+
+  <rect x="360" y="140" width="250" height="140" rx="20" fill="#203d2f"/>
+  <text x="485" y="188" text-anchor="middle" font-family="Courier New" font-size="28" fill="#ffffff">MemLedger Service</text>
+  <text x="485" y="220" text-anchor="middle" font-family="Courier New" font-size="18" fill="#d7efdd">scoring · explainability · policy run</text>
+  <text x="485" y="248" text-anchor="middle" font-family="Courier New" font-size="18" fill="#d7efdd">audit trail persistence</text>
+
+  <rect x="700" y="40" width="220" height="88" rx="18" fill="#c9e0ef" stroke="#1f3b4d" stroke-width="2"/>
+  <text x="810" y="78" text-anchor="middle" font-family="Courier New" font-size="24" fill="#1f3b4d">memory_events</text>
+  <text x="810" y="104" text-anchor="middle" font-family="Courier New" font-size="16" fill="#35556a">append-only ledger</text>
+
+  <rect x="700" y="150" width="220" height="88" rx="18" fill="#d9eed5" stroke="#203d2f" stroke-width="2"/>
+  <text x="810" y="188" text-anchor="middle" font-family="Courier New" font-size="24" fill="#203d2f">memories</text>
+  <text x="810" y="214" text-anchor="middle" font-family="Courier New" font-size="16" fill="#355b44">facts · episodes · summaries</text>
+
+  <rect x="700" y="260" width="220" height="88" rx="18" fill="#f2dccb" stroke="#6a3f2c" stroke-width="2"/>
+  <text x="810" y="298" text-anchor="middle" font-family="Courier New" font-size="24" fill="#6a3f2c">memory_edges</text>
+  <text x="810" y="324" text-anchor="middle" font-family="Courier New" font-size="16" fill="#7e523e">supports · contradicts</text>
+
+  <rect x="700" y="370" width="220" height="88" rx="18" fill="#efe4c3" stroke="#7f6c1e" stroke-width="2"/>
+  <text x="810" y="408" text-anchor="middle" font-family="Courier New" font-size="22" fill="#6a5a14">recall_runs / items</text>
+  <text x="810" y="434" text-anchor="middle" font-family="Courier New" font-size="16" fill="#7f6c1e">selected + filtered evidence</text>
+
+  <rect x="700" y="480" width="220" height="48" rx="14" fill="#ece7f9" stroke="#5f4c95" stroke-width="2"/>
+  <text x="810" y="511" text-anchor="middle" font-family="Courier New" font-size="18" fill="#5f4c95">retention_policies</text>
+
+  <path d="M260 115 H340" stroke="#1f3b4d" stroke-width="4" fill="none"/>
+  <path d="M260 275 H340" stroke="#6a3f2c" stroke-width="4" fill="none"/>
+  <path d="M610 210 H680" stroke="#203d2f" stroke-width="4" fill="none"/>
+  <path d="M610 210 C660 210 660 84 680 84" stroke="#203d2f" stroke-width="4" fill="none"/>
+  <path d="M610 210 C660 210 660 304 680 304" stroke="#203d2f" stroke-width="4" fill="none"/>
+  <path d="M610 210 C660 210 660 414 680 414" stroke="#203d2f" stroke-width="4" fill="none"/>
+  <path d="M610 210 C660 210 660 504 680 504" stroke="#203d2f" stroke-width="4" fill="none"/>
+</svg>
